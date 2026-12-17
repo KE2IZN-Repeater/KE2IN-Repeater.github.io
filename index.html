@@ -312,11 +312,6 @@
                 showPage(button.dataset.page);
 
             });
-
-<<<<<<< HEAD
-    </div>
-</footer>
-<script>
 const pages = document.querySelectorAll(".page");
 const navButtons = document.querySelectorAll("[data-page]");
 const navigation = document.getElementById("mainNav");
@@ -418,39 +413,6 @@ document.querySelectorAll(".faq-question").forEach(button => {
 });
 
 
-=======
-        });
-        function loadPageFromHash() {
-            const requestedPage = location.hash.replace("#", "");
-            const allowedPages = [
-                "home",
-                "maintenance",
-                "info",
-                "frequency"
-            ];
-            if (allowedPages.includes(requestedPage)) {
-                showPage(requestedPage, false);
-            } else {
-                showPage("home", false);
-            }
-        }
-        window.addEventListener("hashchange", loadPageFromHash);
-        menuButton.addEventListener("click", () => {
-            const isOpen = navigation.classList.toggle("open");
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-
-        });
-        document.querySelectorAll(".faq-question").forEach(button => {
-            button.addEventListener("click", () => {
-                const item = button.closest(".faq-item");
-                item.classList.toggle("open");
-
-            });
-
-        });
-
-
->>>>>>> 6a2839de66a99490528996251b1acd5e101ad3e3
 /* LEGAL DOCUMENT CONTENT */
 
 const legalDocuments = {
